@@ -1,0 +1,18 @@
+Assignment
+The task is based on the dataset data_for_analysis. According to the task statement, it is necessary to create a table with descriptive statistics by groups, perform Shapiro-Wilk and Levene's tests, construct Q-Q plots and histograms for all hormones, apply Brunner-Munzel test, Student's t-test, and Wilcoxon test for two independent groups, and build correlation heatmaps separately for each outcome group.
+Software and R version
+The task is accomplished in the 4.x version of R programming language and the latest RStudio environment version
+The following procedures were used in this assignment
+1.	Reading the dataset data_for_analysis.csv with read.csv().
+2.	Creating descriptive statistics for hormone variables by the grouping variable outcome
+3.	Performing the Shapiro-Wilk normality test separately for each hormone in both outcome groups
+4.	Performing Levene's Test for Homogeneity of Variance for each hormone.
+5.	Constructing histograms and Q-Q plots for all hormone variables to visually assess distributional shape and deviation from normality.
+6.	Comparing two independent groups using Brunner-Munzel test, Student's t-test, and Wilcoxon rank-sum test.
+7.	Selecting the most appropriate statistical test based on normality and variance assumptions
+8.	Constructing correlation heatmaps for hormone variables separately in the outcome = 0 and outcome = 1 groups, using Pearson or Spearman correlation depending on the normality of the data
+9.	Generating an exploratory data analysis report with the DataExplorer package.
+Results summary
+The work produces several outputs rather than one single table. First, a descriptive statistics table is created for hormone variables by outcome groups. Second, p-values from the Shapiro-Wilk test and Levene's test are used to evaluate assumptions of normality and homogeneity of variances for each hormone. Third, p-values from Brunner-Munzel, t-test, and Wilcoxon test are added to the data description table in order to compare the two independent groups
+Histograms and Q-Q plots provide graphical evidence about the distribution of hormone variables in each group. Correlation heatmaps show the structure of associations between hormone variables separately for outcome = 0 and outcome = 1, allowing interpretation of differences in correlation patterns between the two groups.
+
